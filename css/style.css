@@ -1,0 +1,90 @@
+* {
+    font-family: "Inter", sans-serif;
+}
+header {
+    z-index: 999;
+}
+.whatsappbtn {
+    border: 1px solid #27Ae60;
+    padding: 10px 18px;
+    color: #27Ae60;
+    font-size: 16px;
+}
+.whatsappbtn i {
+    color: #27Ae60;
+}
+.whatsappbtn:hover {
+    border: 1px solid #27Ae60;
+    color: #27Ae60;
+}
+.call, .call:hover {
+    color: white;
+    padding: 10px 18px;
+    background: linear-gradient(to right, #0acefe, #2699fb);
+}
+.bannerContent h1 {
+    font-size: 52px;
+    font-weight: 700;
+}
+.bannerContent h1 span {
+    color: #2699fb;
+    background: url("../images/Vector\ 63.png") no-repeat bottom;
+}
+.bannerContent p {
+    font-size: 22px;
+}
+.bannerContent ul {
+    list-style: none;
+}
+.bannerContent ul li {
+    font-size: 22px;
+}
+.bannerContent ul li i {
+    color: #2699fb;
+}
+.bannerContentBtn button {
+    width: 50%;
+    padding: 10px 0;
+    border-radius: 5px;
+}
+.bannerContentBtn button:first-child {
+    color: #fff;
+    background: linear-gradient(to right, #0acefe, #2699fb);
+}
+.bannerForm {
+    padding: 40px;
+    border-radius: 10px;
+}
+.bannerForm h3 {
+    font-size: 18px;
+    font-weight: 700;
+}
+.bannerForm button {
+    width: 100%;
+    padding: 10px 0;
+    color: #fff;
+    background: linear-gradient(to right, #0acefe, #2699fb);
+    border: none;
+}
+.counterSection h2 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #2699fb;
+}
+.highlights-section {
+    background-color: #f7faff;
+}
+.highlights-section h2 {
+    font-size: 36px;
+    font-weight: 700;
+}
+.highlights-section p {
+    font-size: 18px;
+}
+.highlightsItems h4 {
+    font-size: 20px;
+    font-weight: 600;
+}
+.highlightsItems p {
+    font-size: 15px;
+}
